@@ -1,0 +1,39 @@
+# Secrets & credentials (NEVER commit)
+*.pem
+*.key
+*.ppk
+id_rsa*
+id_ed25519*
+.vault_pass
+vault_pass*
+*secret*
+*.env
+.env.*
+!.env.example
+
+# Ansible
+*.retry
+.ansible/
+ansible.log
+
+# Python / virtualenv
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# VMware / Disk images
+*.iso
+*.vmdk
+*.vmx
+*.vmem
+*.vmsd
+*.vmsn
+*.nvram
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
